@@ -11,6 +11,7 @@ public class GitPracticeApplication {
 		//souvagya
 		//souvagyagit 
 		System.out.println("🚀 Application started from feature branch!");
+		System.out.println("🔥 Application started - feature TWO");
 	}
 
 }
