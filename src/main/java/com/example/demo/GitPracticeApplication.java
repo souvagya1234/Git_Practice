@@ -9,6 +9,8 @@ public class GitPracticeApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(GitPracticeApplication.class, args);
 		//souvagya
+		//souvagyagit 
+		System.out.println("🚀 Application started from feature branch!");
 	}
 
 }
